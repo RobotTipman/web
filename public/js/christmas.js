@@ -7,9 +7,8 @@ var Christmas = {
   },
 
   isIt: function(date) {
-    if (!date) date = new Date();
-    return (date.getMonth() == Christmas.time.month && date.getDate() == Christmas.time.date);
-  },
+    return true;
+}
 
   thisYear: function() {
     var year = new Date().getYear() + 1900;
